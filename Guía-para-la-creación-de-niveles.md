@@ -73,6 +73,6 @@ Es la capa de patrones donde se pinta el mapa y la que Tiled crea por defecto al
 
 **Para probar el mapa solo hay que cambiar la declaración del mapa en Level.java:**
 
-`mymap = new MapHandler("mapv2.tmx", camera);`
+`mymap = new MapHandler(RUTA_DEL_MAPA, camera);`
 
 
