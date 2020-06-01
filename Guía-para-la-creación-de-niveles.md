@@ -47,7 +47,7 @@ Tiled se puede ver como un Paint, excepto que los colores son imagenes que se se
 ![](https://i.postimg.cc/hjDsMjZd/Tiled6.png)
 
 ## Formato de capas
-**Antes de agregar algún objeto asegurarse de que estan en la capa correcta. La capa seleccionada aparece en negritas en la sección de capas**
+**Antes de agregar algún objeto asegurarse de que estan en la capa correcta. La capa seleccionada aparece en negritas o resaltada en la sección de capas**
 ### Other
 Es para marcar objetos importantes como el punto de salida y la posición inicial del jugador. Para marcar estos se crean cuadros de 64 x 64 (un cuadro de la cuadrícula), y la manera de diferenciar la cuadrícula es seleccionando esos cuadrados y cambiando su atributo Nombre por "Player" o "Exit"
 ![](https://i.postimg.cc/Zn9rDy8C/Captura-de-pantalla-61.png)
