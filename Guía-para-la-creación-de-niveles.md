@@ -69,4 +69,10 @@ Es para marcar la posición inicial y los de los items que estaran en el mapa. P
 ### Floor
 Es la capa de patrones donde se pinta el mapa y la que Tiled crea por defecto al crear un nuevo mapa, tampoco importa que se llame Floor, puede ser cualquier nombre.
 
+***
+
+**Para probar el mapa solo hay que cambiar la declaración del mapa en Level.java:**
+
+`mymap = new MapHandler("mapv2.tmx", camera);`
+
 
